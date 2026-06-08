@@ -1,0 +1,10 @@
+# Secrets — never commit live WiFi credentials / webhook URLs.
+secrets.py
+
+# Runtime data written on the Pico's flash.
+events.jsonl
+
+# MicroPython / Python bytecode caches.
+__pycache__/
+*.pyc
+*.mpy
